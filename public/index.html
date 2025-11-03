@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>djcom.kr</title>
-  <meta name="description" content="Simplicity is Sophistication" />
+  <meta name="description" content="Simplicity is the ultimate sophistication." />
   <meta name="color-scheme" content="light dark" />
   <meta property="og:title" content="djcom.kr" />
-  <meta property="og:description" content="Simplicity is Sophistication" />
+  <meta property="og:description" content="Simplicity is the ultimate sophistication." />
   <meta property="og:type" content="website" />
   <style>
     :root {
@@ -35,7 +35,7 @@
       overflow: hidden; /* 스크롤 제거 */
     }
 
-    .card {
+    a.card {
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -48,13 +48,17 @@
       background: linear-gradient(to bottom right, color-mix(in oklab, var(--bg) 96%, var(--fg)), var(--bg));
       box-shadow: 0 20px 60px rgba(0,0,0,.06);
       text-align: center;
-      transition: transform .5s ease, box-shadow .5s ease, border-color .5s ease;
+      text-decoration: none;
+      color: inherit;
+      transition: transform .5s ease, box-shadow .5s ease, border-color .5s ease, background .3s ease;
+      cursor: pointer;
     }
 
-    .card:hover {
+    a.card:hover {
       transform: translateY(-3px);
       box-shadow: 0 30px 80px rgba(0,0,0,.10);
       border-color: color-mix(in oklab, var(--ring), var(--fg) 20%);
+      background: linear-gradient(to bottom right, color-mix(in oklab, var(--bg) 90%, var(--fg)), var(--bg));
     }
 
     .logo {
@@ -66,7 +70,7 @@
       transition: transform .6s cubic-bezier(.2,.8,.2,1), filter .6s ease;
     }
 
-    .card:hover .logo {
+    a.card:hover .logo {
       transform: scale(1.03);
       filter: drop-shadow(0 10px 24px rgba(0,0,0,.14));
     }
@@ -88,7 +92,7 @@
     }
 
     @media (max-width: 480px) {
-      .card {
+      a.card {
         width: 85vw;
         height: 70vh;
         padding: 24px;
@@ -101,10 +105,10 @@
   </style>
 </head>
 <body>
-  <section class="card" aria-label="Intro">
+  <a href="https://sites.google.com/view/djcom-home" class="card" target="_blank" rel="noopener noreferrer">
     <img class="logo" src="./logo.png" alt="BirdieAlgorithm mark" width="512" height="512" />
     <p class="sub">Simplicity is the ultimate sophistication.</p>
-  </section>
+  </a>
 
   <footer>
     © BirdieAlgorithm
